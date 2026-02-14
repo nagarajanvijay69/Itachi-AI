@@ -43,7 +43,7 @@
           .title{
                font-size: 25px;
           }
-          button{
+          /* button{
                margin: 10px 0px;
                border-radius: 5px;
                color: white;
@@ -52,7 +52,7 @@
                border: none;
                height: 30px;
                width: 70px;
-          }
+          } */
      }
 
      img{
@@ -60,4 +60,35 @@
           width: 180px;
           border-radius: 50%;
      }
+}
+
+.chat-btn{
+     width: 250px;
+}
+
+.log-btn{
+     width: 100px;
+}
+
+.home button{
+     background: rgb(8, 92, 8);
+     color: white;
+     border-radius: 10px;
+     border: none;
+     height: 50px;
+     cursor: pointer;
+}
+
+.section-btn{
+     display: flex;
+     gap: 10px;
+}
+
+.hide-link{
+     text-decoration: none;
+     color: white;
+}
+
+.title{
+     margin-bottom: 20px;
 }

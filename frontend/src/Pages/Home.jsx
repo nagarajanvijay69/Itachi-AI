@@ -11,7 +11,7 @@ const Home = () => {
     const [Loading, setLoading] = useState(true);
 
     const InitMessage = () =>{
-      const messages = axios.get('https://itachi-ai-backend-t9l9.onrender.com')
+      const messages = axios.get(`${import.meta.env.VITE_SERVER_URI}`);
       messages.then((res) => {
         console.log(res.data);
         setLoading(false);
@@ -40,9 +40,10 @@ const Home = () => {
             </div>
             <div className="info-2">
             <div className="title"><b>Please Login To Continue</b></div>
-             <Link to ='/log-in' className='btn'><button>Login</button></Link>
-             <div className="title">Chat without Login</div>
-             <Link to ='/chat' className='btn'><button>Click Me</button></Link>
+              <div className="section-btn">
+                <button className='chat-btn'><Link to ='/chat' className='hide-link'>Chat Now</Link></button>
+                <button className='log-btn'><Link to='/log-in' className='hide-link'>Login</Link></button>
+              </div>
             </div>
           </div>
         </div>

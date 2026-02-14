@@ -40,7 +40,7 @@ const Signup = () => {
 
       
       try {
-        const response = await axios.post('https://itachi-ai-backend-t9l9.onrender.com/signup', {
+        const response = await axios.post(`${import.meta.env.VITE_SERVER_URI}/signup`, {
           name: tempName,
           email: tempEmail,
           password: tempPassword
@@ -69,21 +69,19 @@ const Signup = () => {
          <div className="heading"><b>Sign Up</b></div>
          <div className='table'>
            <div className='row'>
-             <div>User Name </div>
-             <input type="text"  value={Name} onChange={(e)=> setName(e.target.value)}/>
+             <input type="text" name='username' placeholder='Enter username' value={Name} onChange={(e)=> setName(e.target.value)}/>
            </div>
            <div className='row'>
-             <div>E-mail Id  </div>
-             <input type="email" value={Email} onChange={(e)=> setEmail(e.target.value)}/>
+             <input type="email" name='email' placeholder='Enter your email' value={Email} onChange={(e)=> setEmail(e.target.value)}/>
            </div>
            <div className='row'>
-             <div>Password </div>
-             <input type="password" value={Password} onChange={(e)=> setPassword(e.target.value)}/>
+             <input type="password" name='password'
+              placeholder='Enter your password' value={Password} onChange={(e)=> setPassword(e.target.value)}/>
            </div>
            <button onClick={loginData}>Sign up</button>
          </div>
          <div className="signup">Already Sign up ?</div>
-        <Link to='/log-in'><button>Login</button></Link> 
+        <Link to='/log-in' className='link-sp'><button>Login</button></Link> 
        </div>
        <Link to='/chat' className='link'><span className='link'>Go to Chat Page</span></Link>
      </div>

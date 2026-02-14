@@ -33,7 +33,7 @@ const SidebarData = () => {
     // console.log('sidebar', SidebarPrompt);
     // console.log('flush',newtemp);
     try {
-      const res = await axios.put('https://itachi-ai-backend-t9l9.onrender.com/update', {
+      const res = await axios.put(`${import.meta.env.VITE_SERVER_URI}/update`, {
         user: User,
         updatedChats: promptvalue
       }
@@ -48,7 +48,7 @@ const SidebarData = () => {
   const fetch = async (allprompt) => {
     try {
       const userId = User._id;
-      allprompt = await axios.post('https://itachi-ai-backend-t9l9.onrender.com/getdata', {
+      allprompt = await axios.post(`${import.meta.env.VITE_SERVER_URI}/getdata`, {
         id: userId
       })
       // console.log('allPrompt : ',allprompt.data.userdata.userPrompt);

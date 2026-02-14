@@ -59,7 +59,7 @@ const Chat = () => {
 
 
     try {
-      const response = await axios.post('http://localhost:3000/message', {
+      const response = await axios.post(`${import.meta.env.VITE_SERVER_URI}/message`, {
         prompt: tempvalue
       }, {
         headers: {

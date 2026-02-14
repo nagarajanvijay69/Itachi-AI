@@ -1,4 +1,4 @@
-.login{
+.login {
      height: 100dvh;
      width: 100dvw;
      box-sizing: border-box;
@@ -8,30 +8,35 @@
      justify-content: center;
      align-items: center;
 
-     .form{
+     .form {
+          padding: 30px 0;
           position: relative;
           top: -30px;
           display: flex;
           flex-direction: column;
           background-color: #1f1c1c;
-          height: 400px;
           width: 300px;
           border-radius: 20px;
           text-align: center;
           align-items: center;
-          .heading{
+
+          .link-width{
+               width: 83%;
+          }
+
+          .heading {
                width: 100%;
                margin: 30px 0;
                font-size: 25px;
           }
 
-          .table .row{
+          .table .row {
                margin: 10px 10px;
           }
 
-          .table button{
-               height: 30px;
-               width: 70px;
+          .table button {
+               height: 40px;
+               width: 90%;
                background: green;
                color: aliceblue;
                border: none;
@@ -39,13 +44,14 @@
                margin-bottom: 10px;
           }
 
-          .signup{
+          .signup {
                margin-top: 10px 0;
                height: 20px;
           }
-          button{
-               height: 30px;
-               width: 70px;
+
+          button {
+               height: 40px;
+               width: 90%;
                background: green;
                color: aliceblue;
                border: none;
@@ -55,7 +61,7 @@
 
           input:focus,
           textarea:focus,
-          select:focus{
+          select:focus {
                outline: none;
                border: none;
                box-shadow: none;
@@ -65,12 +71,25 @@
 
 }
 
-.login Link{
+.login Link {
      text-decoration: none;
      color: white;
 }
 
-.link{
+.link {
      color: green;
      text-decoration: none;
+}
+
+.inputs {
+     border: none;
+     outline: none;
+     height: 40px;
+     width: 200px;
+     border-radius: 5px;
+     padding: 0 10px;
+}
+
+.pointer{
+     cursor: pointer;
 }

@@ -26,7 +26,7 @@ const Login = () => {
         
 
         try {
-             response = await axios.post('https://itachi-ai-backend-t9l9.onrender.com/login', {
+             response = await axios.post(`${import.meta.env.VITE_SERVER_URI}/login`, {
               email: tempEmail,
               password: tempPassword
            })
@@ -66,18 +66,18 @@ const Login = () => {
         <div className="heading"><b>Log In</b></div>
         <div className='table'>
           <div className='row'>
-            <div>Email id </div>
-            <input type="text" value={Email} onChange={(e)=> setEmail(e.target.value)}/>
+            <input type="email" name='email'
+             placeholder='Enter your email' className='inputs' value={Email} onChange={(e)=> setEmail(e.target.value)}/>
           </div>
           <div className='row'>
-            <div>Password </div>
-            <input type="password" spellCheck value={Password} onChange={(e)=> setPassword(e.target.value)}/>
+            <input type="password" placeholder='Enter your password'name='password'
+             className='inputs' value={Password} onChange={(e)=> setPassword(e.target.value)}/>
           </div>
-          <button onClick={userLogin}>Log in</button>
+          <button onClick={userLogin} className='log-btn pointer'>Log in</button>
         </div>
         <div className="signup">New user ?</div>
         <div className="signup">Sign In to Continue</div>
-       <Link to='/sign-up'><button>Sign Up</button></Link> 
+       <Link className='link-width pointer' to='/sign-up'><button className='pointer'>Sign Up</button></Link> 
       </div>
       <Link to='/chat' className='link'><span className='link'>Go to Chat Page</span></Link>
     </div>

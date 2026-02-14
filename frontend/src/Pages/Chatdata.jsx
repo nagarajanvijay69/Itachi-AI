@@ -45,7 +45,7 @@ const Chatdata = () => {
 
 
     try {
-      const response = await axios.post('https://itachi-ai-backend-t9l9.onrender.com/message', {
+      const response = await axios.post(`${import.meta.env.VITE_SERVER_URI}/message`, {
         prompt: tempvalue
       }, {
         headers: {
@@ -61,7 +61,7 @@ const Chatdata = () => {
       if (boolean == 1) return;
 
       try {
-        const response = await axios.put('https://itachi-ai-backend-t9l9.onrender.com/updatedata', {
+        const response = await axios.put(`${import.meta.env.VITE_SERVER_URI}/updatedata`, {
           user: User,
           userPrompt: tempvalue
         })

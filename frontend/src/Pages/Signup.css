@@ -9,12 +9,13 @@
      align-items: center;
 
      .form{
+          padding: 20px 0;
+          padding-bottom: 40px;
           position: relative;
           top: -30px;
           display: flex;
           flex-direction: column;
           background-color: #1f1c1c;
-          height: 400px;
           width: 300px;
           border-radius: 20px;
           text-align: center;
@@ -29,9 +30,14 @@
                margin: 10px 10px;
           }
 
+          .table{
+               width: 95%;
+          }
+
           .table button{
-               height: 30px;
-               width: 70px;
+               cursor: pointer;
+               height: 40px;
+               width: 90%;
                background: green;
                color: aliceblue;
                border: none;
@@ -44,8 +50,9 @@
                height: 20px;
           }
           button{
-               height: 30px;
-               width: 70px;
+               cursor: pointer;
+               height: 40px;
+               width: 90%;
                background: green;
                color: aliceblue;
                border: none;
@@ -56,17 +63,16 @@
 
 
 }
-/* 
+
+.link-sp{
+     width: 95%;
+}
+
 input{
      border: none;
      border-radius: 3px;
-     height: 20px;
+     height: 40px;
+     width: 90%;
+     padding: 0 10px;
+     outline: none;
 }
-
-input:focus,
-     textarea:focus,
-     select:focus{
-          outline: none;
-          border: none;
-          box-shadow: none;
-     } */
